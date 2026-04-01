@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6D365"/>
+      <stop offset="50%" stop-color="#D4A017"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+    <linearGradient id="goldLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="100%" stop-color="#D4A017"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield shape -->
+  <path d="M32 4L8 14v18c0 14 10.5 22.8 24 27 13.5-4.2 24-13 24-27V14L32 4z" fill="url(#gold)" opacity="0.15" stroke="url(#gold)" stroke-width="2"/>
+  <!-- Pulse/heartbeat line (observability) -->
+  <polyline points="14,36 22,36 26,24 30,44 34,30 38,38 42,28 46,36 52,36" fill="none" stroke="url(#goldLight)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Eye (observability symbol) -->
+  <ellipse cx="32" cy="22" rx="10" ry="6" fill="none" stroke="url(#goldLight)" stroke-width="2"/>
+  <circle cx="32" cy="22" r="3" fill="url(#goldLight)"/>
+  <!-- G1 text -->
+  <text x="32" y="56" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="800" fill="url(#goldLight)">G1</text>
+</svg>
